@@ -1,0 +1,18 @@
+{
+  "name": "klinik-sehat-voice-agent",
+  "version": "0.1.0",
+  "description": "Voice AI agent for Klinik Sehat (Twilio Voice AI Hackathon, Track 1) — Twilio Conversation Relay + Otari LLM.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/conversation.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
